@@ -1,0 +1,1 @@
+# glossery-english-swedish
